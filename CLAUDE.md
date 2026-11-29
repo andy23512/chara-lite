@@ -13,7 +13,7 @@ Deployed as a static site to GitHub Pages at https://andy23512.github.io/chara-l
 - Angular 21 (standalone, signals-based) + NgRx (`@ngrx/signals`, `@ngrx/store`, `@ngrx/component`)
 - Nx 22 as the build/task runner (single-project workspace, executor is `@angular-devkit/build-angular`)
 - TypeScript 5.9, SCSS, Tailwind CSS, Angular Material, AG Grid
-- `@ngx-translate` for i18n (locale files under `src/assets/i18n/`: en, zh-TW, jp)
+- `@ngx-translate` for i18n (locale files under `src/assets/i18n/`: en, zh-TW, ja)
 - Package manager: Yarn (Berry, `node-modules` linker — see `.yarnrc.yml`)
 - Web Serial API used directly (`src/app/services/serial-handler.service.ts`, `serial-port-handler.service.ts`) — **still talks the CharaChorder 3D device protocol, inherited from Chara, not yet switched to CharaChorder Lite / `tangent-cc-lib`.**
 
