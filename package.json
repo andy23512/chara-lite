@@ -92,6 +92,8 @@
     "typescript": "5.9.3"
   },
   "resolutions": {
+    "vite": "7.3.8",
+    "websocket-driver": "^0.8.0",
     "nx/axios": "^1.21.1",
     "nx/follow-redirects": "^1.16.3",
     "nx/smol-toml": "^1.9.1",
